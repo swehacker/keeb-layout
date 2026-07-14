@@ -1,0 +1,130 @@
+{
+  "title": "Home Row Mods – Swedish ISO macOS",
+  "rules": [
+    {
+      "description": "Home Row Mods — ASDF / JKLö (built-in keyboard only)",
+      "manipulators": [
+        {
+          "description": "A → Ctrl (hold) / a (tap)",
+          "type": "basic",
+          "from": {
+            "key_code": "a",
+            "modifiers": { "optional": ["any"] }
+          },
+          "to_if_held_down": [{ "key_code": "left_control" }],
+          "to_if_alone": [{ "key_code": "a" }],
+          "conditions": [{ "type": "device_if", "identifiers": [{ "is_built_in_keyboard": true }] }],
+          "parameters": {
+            "basic.to_if_held_down_threshold_milliseconds": 200,
+            "basic.to_if_alone_timeout_milliseconds": 200
+          }
+        },
+        {
+          "description": "S → Option (hold) / s (tap)",
+          "type": "basic",
+          "from": {
+            "key_code": "s",
+            "modifiers": { "optional": ["any"] }
+          },
+          "to_if_held_down": [{ "key_code": "left_option" }],
+          "to_if_alone": [{ "key_code": "s" }],
+          "conditions": [{ "type": "device_if", "identifiers": [{ "is_built_in_keyboard": true }] }],
+          "parameters": {
+            "basic.to_if_held_down_threshold_milliseconds": 200,
+            "basic.to_if_alone_timeout_milliseconds": 200
+          }
+        },
+        {
+          "description": "D → Shift (hold) / d (tap)",
+          "type": "basic",
+          "from": {
+            "key_code": "d",
+            "modifiers": { "optional": ["any"] }
+          },
+          "to_if_held_down": [{ "key_code": "left_shift" }],
+          "to_if_alone": [{ "key_code": "d" }],
+          "conditions": [{ "type": "device_if", "identifiers": [{ "is_built_in_keyboard": true }] }],
+          "parameters": {
+            "basic.to_if_held_down_threshold_milliseconds": 200,
+            "basic.to_if_alone_timeout_milliseconds": 200
+          }
+        },
+        {
+          "description": "F → Command (hold) / f (tap)",
+          "type": "basic",
+          "from": {
+            "key_code": "f",
+            "modifiers": { "optional": ["any"] }
+          },
+          "to_if_held_down": [{ "key_code": "left_command" }],
+          "to_if_alone": [{ "key_code": "f" }],
+          "conditions": [{ "type": "device_if", "identifiers": [{ "is_built_in_keyboard": true }] }],
+          "parameters": {
+            "basic.to_if_held_down_threshold_milliseconds": 200,
+            "basic.to_if_alone_timeout_milliseconds": 200
+          }
+        },
+        {
+          "description": "J → Command (hold) / j (tap)",
+          "type": "basic",
+          "from": {
+            "key_code": "j",
+            "modifiers": { "optional": ["any"] }
+          },
+          "to_if_held_down": [{ "key_code": "right_command" }],
+          "to_if_alone": [{ "key_code": "j" }],
+          "conditions": [{ "type": "device_if", "identifiers": [{ "is_built_in_keyboard": true }] }],
+          "parameters": {
+            "basic.to_if_held_down_threshold_milliseconds": 200,
+            "basic.to_if_alone_timeout_milliseconds": 200
+          }
+        },
+        {
+          "description": "K → Shift (hold) / k (tap)",
+          "type": "basic",
+          "from": {
+            "key_code": "k",
+            "modifiers": { "optional": ["any"] }
+          },
+          "to_if_held_down": [{ "key_code": "right_shift" }],
+          "to_if_alone": [{ "key_code": "k" }],
+          "conditions": [{ "type": "device_if", "identifiers": [{ "is_built_in_keyboard": true }] }],
+          "parameters": {
+            "basic.to_if_held_down_threshold_milliseconds": 200,
+            "basic.to_if_alone_timeout_milliseconds": 200
+          }
+        },
+        {
+          "description": "L → Option (hold) / l (tap)",
+          "type": "basic",
+          "from": {
+            "key_code": "l",
+            "modifiers": { "optional": ["any"] }
+          },
+          "to_if_held_down": [{ "key_code": "right_option" }],
+          "to_if_alone": [{ "key_code": "l" }],
+          "conditions": [{ "type": "device_if", "identifiers": [{ "is_built_in_keyboard": true }] }],
+          "parameters": {
+            "basic.to_if_held_down_threshold_milliseconds": 200,
+            "basic.to_if_alone_timeout_milliseconds": 200
+          }
+        },
+        {
+          "description": "Ö (semicolon position) → Ctrl (hold) / ö (tap)",
+          "type": "basic",
+          "from": {
+            "key_code": "semicolon",
+            "modifiers": { "optional": ["any"] }
+          },
+          "to_if_held_down": [{ "key_code": "right_control" }],
+          "to_if_alone": [{ "key_code": "semicolon" }],
+          "conditions": [{ "type": "device_if", "identifiers": [{ "is_built_in_keyboard": true }] }],
+          "parameters": {
+            "basic.to_if_held_down_threshold_milliseconds": 200,
+            "basic.to_if_alone_timeout_milliseconds": 200
+          }
+        }
+      ]
+    }
+  ]
+}
